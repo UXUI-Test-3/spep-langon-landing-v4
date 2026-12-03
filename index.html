@@ -1,0 +1,361 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SPEP LangON — PC 랜딩 v3</title>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-dynamic-subset.min.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400&family=Outfit:wght@500;600;700&display=swap" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<div class="page" id="page">
+
+  <!-- ===== Header ===== -->
+  <header class="gnb is-dark" id="gnb">
+    <div class="gnb__inner">
+      <a class="logo-sm" href="#hc" aria-label="LangON 홈">
+        <span class="logo-sm__symbol" aria-hidden="true">
+          <span class="logo-sm__layer logo-sm__layer--a"><img src="assets/logo-a-fill.svg" alt="" /></span>
+          <span class="logo-sm__layer logo-sm__layer--b"><img src="assets/logo-b-fill.svg" alt="" /></span>
+          <span class="logo-sm__layer logo-sm__layer--c"><img src="assets/logo-c-fill.svg" alt="" /></span>
+        </span>
+        <span class="logo-sm__word"><img src="assets/logo-wordmark.svg" alt="LangON" width="114.105" height="29.177" /></span>
+      </a>
+      <nav class="gnb__menu" aria-label="주요 메뉴">
+        <button type="button" class="gnb__link">서비스 소개 <img class="ic" src="assets/ic-chevron-down.svg" alt="" width="20" height="20" /></button>
+        <button type="button" class="gnb__link">비즈니스/제휴 <img class="ic" src="assets/ic-chevron-down.svg" alt="" width="20" height="20" /></button>
+      </nav>
+      <div class="gnb__util">
+        <button type="button" class="gnb__sm">KOR <img class="ic" src="assets/ic-arrow-drop-down.svg" alt="" width="18" height="18" /></button>
+        <button type="button" class="gnb__sm"><img class="ic" src="assets/ic-account.svg" alt="" width="18" height="18" /> 로그인</button>
+        <a class="btn-sq btn-sq--sm" href="#">플랜 시작하기</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="indicator is-dark" id="indicator" aria-hidden="true">
+    <i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+  </div>
+
+  <main>
+    <!-- ===== 한 화면 전환: 히어로(376:23049) → 원형 마스크(376:23022) → How(376:22865) → What(376:22852) → Knowing ⇄ Speaking(376:22904) =====
+         화면을 덮던 네이비 화면이 원으로 줄어들고, 원 바깥으로 흰 화면이 드러난다.
+         제목은 원 안(흰 글자)과 원 밖(검은 글자)에 같은 자리로 겹쳐 두어, 원의 경계를 따라 색이 바뀐다. -->
+    <section class="sec hc sticky-wrap" id="hc" data-ind="1" data-theme="dark">
+      <div class="sticky-frame">
+        <div class="frame-1080" id="hcBase">
+          <div class="head" id="hcHeadDark" style="left:160px;top:140px">
+            <span class="eyebrow"><i></i>Knowing ≠ Using</span>
+            <h2 class="h52"><span class="ln"><span>분명 알고 있는데</span></span><span class="ln"><span id="hcLine2">왜 입에선 안 나올까요?</span></span></h2>
+          </div>
+          <p class="p18 hc__body" id="hcBody">배운 영어는 많은데,<br />실제 대화는 여전히 쉽지 않아요.</p>
+        </div>
+        <div class="hc__circle" id="hcCircle">
+          <div class="hw__bg" id="hwBg"></div>
+          <div class="frame-1080">
+            <span class="pill" data-px="-90" style="left:-75px;top:-12px;width:421px;height:125px"></span>
+            <span class="pill" data-px="70" style="left:280px;top:460px;width:273px;height:81px"></span>
+            <span class="pill" data-px="-140" style="left:1275px;top:898px;width:751px;height:223px"></span>
+            <span class="pill" data-px="100" style="left:1369px;top:168px;width:377px;height:112px"></span>
+            <div class="hc__inner" id="hcInner">
+              <span class="ghost ghost--how" id="ghostHow" aria-hidden="true">How</span>
+              <div class="how__q" id="howQ"><img src="assets/s6-3d-question.png" alt="" width="476" height="476" /></div>
+            </div>
+            <span class="ghost ghost--what" id="ghostWhat" aria-hidden="true">What</span>
+            <div class="head" id="hcHeadWhite" style="left:160px;top:140px" aria-hidden="true">
+              <span class="eyebrow eyebrow--dark eyebrow--white"><i></i>How to Say</span>
+              <h2 class="h52 is-white"><span class="ln"><span>분명 알고 있는데</span></span></h2>
+            </div>
+            <div class="head" id="headWhat" style="left:160px;top:140px">
+              <span class="eyebrow eyebrow--dark eyebrow--white"><i></i>What to Say</span>
+              <h2 class="h52 h52--medium is-white"><span class="ln"><span>어떻게 말할지 보다,</span></span><span class="ln"><span>무엇을 말할지.</span></span></h2>
+              <p class="p18 is-white">표현에 대한 고민을 줄이고, 대화에 집중해 보세요.</p>
+            </div>
+          </div>
+          <!-- 04 Brand bridge (376:22904) — 792 높이를 1080 프레임 세로 가운데(+144)에 -->
+          <div class="br__stage" id="brStage">
+            <div class="frame-1080">
+              <div class="br__frame">
+                <svg class="bridge__blob" viewBox="0 0 1200 600" width="1200" height="600" aria-hidden="true">
+                  <defs>
+                    <linearGradient id="bridgeGrad" x1="11.9336" y1="24" x2="922.06" y2="605.757" gradientUnits="userSpaceOnUse">
+                      <stop stop-color="#2F6BFF" /><stop offset="0.5" stop-color="#3A86FF" /><stop offset="1" stop-color="#3EE6C1" />
+                    </linearGradient>
+                    <filter id="goo" filterUnits="userSpaceOnUse" x="-400" y="-300" width="2000" height="1200" color-interpolation-filters="sRGB">
+                      <feGaussianBlur in="SourceGraphic" stdDeviation="30" />
+                      <feColorMatrix values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 40 -19" />
+                    </filter>
+                    <mask id="gooMask" maskUnits="userSpaceOnUse" x="-400" y="-300" width="2000" height="1200">
+                      <g filter="url(#goo)">
+                        <ellipse id="gooL" cx="300" cy="300" rx="288" ry="280" fill="#fff" />
+                        <ellipse id="gooR" cx="900" cy="300" rx="288" ry="280" fill="#fff" />
+                        <ellipse id="gooC" cx="600" cy="300" rx="150" ry="118" fill="#fff" />
+                      </g>
+                    </mask>
+                  </defs>
+                  <rect id="gooFill" x="-400" y="-300" width="2000" height="1200" fill="url(#bridgeGrad)" mask="url(#gooMask)" />
+                  <path id="blobExact" opacity="0" fill="url(#bridgeGrad)" d="M499.202 122.4C566.402 197.6 633.602 197.6 700.802 122.4C737.235 79.0599 786.116 47.9734 840.816 33.3562C895.516 18.7391 953.388 21.2985 1006.58 40.6875C1059.78 60.0764 1105.73 95.3567 1138.19 141.744C1170.66 188.131 1188.07 243.381 1188.07 300C1188.07 356.619 1170.66 411.869 1138.19 458.256C1105.73 504.643 1059.78 539.924 1006.58 559.313C953.388 578.702 895.516 581.261 840.816 566.644C786.116 552.027 737.235 520.94 700.802 477.6C633.602 402.4 566.402 402.4 499.202 477.6C462.768 520.94 413.887 552.027 359.187 566.644C304.487 581.261 246.615 578.702 193.419 559.313C140.223 539.924 94.277 504.643 61.8119 458.256C29.3469 411.869 11.9336 356.619 11.9336 300C11.9336 243.381 29.3469 188.131 61.8119 141.744C94.277 95.3567 140.223 60.0764 193.419 40.6875C246.615 21.2985 304.487 18.7391 359.187 33.3562C413.887 47.9734 462.768 79.0599 499.202 122.4Z" />
+                </svg>
+                <div class="bridge__glow" id="bridgeGlow"></div>
+                <span class="bridge__word bridge__word--k" id="wordK">Knowing</span>
+                <span class="bridge__word bridge__word--s" id="wordS">Speaking</span>
+                <p class="bridge__cap" id="bridgeCap">아는 영어가, 말하는 영어로 이어지는 순간</p>
+              </div>
+            </div>
+          </div>
+          <!-- S 말풍선(376:22861)이 작아지며 심벌(376:22910) 자리로 이동 → 심벌로 교체 -->
+          <div class="frame-1080 hc__top">
+            <div class="what__bubble" id="whatBubble"><img src="assets/s7-3d-bubble.png" alt="" width="532" height="532" /></div>
+            <img class="bridge__symbol" style="top:472.8px" id="bridgeSymbol" src="assets/bridge-symbol.svg" alt="" width="80" height="84" />
+          </div>
+          <!-- 01 Hero (376:23049): 원형 마스크 안에 있어, 원이 줄어들면 사진도 원으로 줄어든다 -->
+          <div class="hc__hero" id="hcHero">
+            <div class="hero__media" id="heroMedia"><img src="assets/hero-photo.jpg" alt="" width="1920" height="1080" /></div>
+            <div class="hero__overlay"></div>
+            <div class="frame-1080">
+              <div class="hero__copy" id="heroCopy">
+                <h1 class="hero__title">
+                  <span class="ln"><span>알고 있는 영어를,</span></span>
+                  <span class="ln"><span>쓸 수 있는 영어로.</span></span>
+                </h1>
+                <p class="hero__sub">
+                  <span class="ln"><span>아는 단어는 많은데 막상 무슨 말을 해야 할지 고민되나요?</span></span>
+                  <span class="ln"><span>상황에 맞는 한 마디부터 자유로운 대화까지</span></span>
+                  <span class="ln"><span>LangON에서 말이 되는 영어를 경험해 보세요.</span></span>
+                </p>
+                <a class="btn-sq btn-sq--white hero__cta" href="#">바로 시작하기</a>
+              </div>
+              <div class="hero__bar" id="heroBar">
+                <span>LangON</span>
+                <span class="eyebrow eyebrow--dark"><i></i>AI Speaking Total Coach</span>
+                <span class="hero__scroll">Scroll Down <i></i></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 06 → 07 한 화면 전환 (390:28258 풀스크린 사진 → 390:28273 카드 + 휴대폰) =====
+         화면을 채운 사진 프레임이 가로 카드로 줄어들고, 사진이 휴대폰을 든 손으로 바뀌며 휴대폰 목업이 올라온다. -->
+    <section class="sec sc sticky-wrap" id="sc" data-ind="5" data-theme="dark">
+      <div class="sticky-frame">
+        <div class="sc__card" id="scCard">
+          <img class="sc__photo-a" id="scA" src="assets/s6-photo.jpg" alt="" width="1872" height="1032" />
+          <span class="ui-label sc__label-a" id="scLabelA">UI 화면</span>
+          <div class="sc__photo-b" id="scB"><img src="assets/s7-card.jpg" alt="" width="1600" height="600" /></div>
+        </div>
+        <div class="frame-1080">
+          <div class="sc__phone" id="scPhone">
+            <img src="assets/s7-phone.png" alt="" width="991" height="1080" />
+            <span class="ui-label sc__label-b">UI 화면</span>
+          </div>
+          <div class="sc__copy" id="scCopyA">
+            <h2 class="h48"><span class="ln"><span>영어를 아는 것과</span></span><span class="ln"><span>쓰는 것은 다르니까.</span></span></h2>
+            <p class="p18s">영어를 배우는 경험만큼,<br />상황에 맞게 꺼내 쓰는 경험이 필요해요.</p>
+          </div>
+          <div class="sc__copy" id="scCopyB">
+            <h2 class="h48"><span class="ln"><span>문장보다 먼저,</span></span><span class="ln"><span>상황에 반응하는 영어</span></span></h2>
+            <p class="p18s">실제 대화는 문장이 아닌 상황에서 시작하니까.<br />상황에 맞는 한마디부터 다양한 대화까지</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 08 How LangON Works — stacked panels (376:22791) ===== -->
+    <section class="sec works" data-ind="6" data-theme="light">
+      <div class="head" data-head style="left:160px;top:0">
+        <span class="eyebrow"><i></i>How LangON Works</span>
+        <h2 class="h52"><span class="ln"><span>마음껏, 마음대로,</span></span><span class="ln"><span>언제든 다시 말하면서.</span></span></h2>
+        <p class="p18">처음부터 완벽한 문장을 말할 필요는 없어요.<br />직접 말해보고, 헷갈렸던 표현은 다시 익히고, 다양한 대화에서 활용하며 내 영어를 만들어가요.</p>
+      </div>
+      <div class="works__list">
+        <article class="wpanel" style="--c:var(--navy)">
+          <div class="wpanel__block"></div>
+          <span class="wpanel__no">01</span>
+          <h3 class="wpanel__en">Guided Chat</h3>
+          <p class="wpanel__ko">가이드챗</p>
+          <p class="wpanel__desc">실전에서 마주할 대화, 미리 말해봐요.</p>
+          <div class="wpanel__tile tile-skill" aria-label="학습 지표: 문법, 어휘, 발음, 유창성">
+            <div class="tile-skill__row" style="top:40px"><span>문법</span><i><b style="width:220px"></b></i></div>
+            <div class="tile-skill__row" style="top:86px"><span>어휘</span><i><b style="width:170px"></b></i></div>
+            <div class="tile-skill__row" style="top:132px"><span>발음</span><i><b style="width:200px"></b></i></div>
+            <div class="tile-skill__row" style="top:178px"><span>유창성</span><i><b style="width:130px"></b></i></div>
+          </div>
+        </article>
+        <article class="wpanel" style="--c:var(--blue)">
+          <div class="wpanel__block"></div>
+          <span class="wpanel__no">02</span>
+          <h3 class="wpanel__en">AI Conversation</h3>
+          <p class="wpanel__ko">AI 대화</p>
+          <p class="wpanel__desc">대화할수록 선명해지는, 상황에 딱 맞는 영어.</p>
+          <div class="wpanel__tile tile-days" aria-label="복습 일정: D+3, D+7, D+14">
+            <span class="is-on" style="left:28px">D+3</span>
+            <span style="left:140px">D+7</span>
+            <span style="left:252px">D+14</span>
+          </div>
+        </article>
+        <article class="wpanel" style="--c:#333">
+          <div class="wpanel__block"></div>
+          <span class="wpanel__no">03</span>
+          <h3 class="wpanel__en">Relay</h3>
+          <p class="wpanel__ko">릴레이</p>
+          <p class="wpanel__desc">헷갈렸던 표현은 다시, 새로운 표현은 하나 더.</p>
+          <div class="wpanel__tile tile-level" aria-label="현재 레벨 B1, 초중급, 다음 레벨까지 38%">
+            <span class="tile-level__ring"></span>
+            <strong>B1</strong>
+            <p>초중급 · 다음 레벨까지 38%</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== 09 → 10 → 11 → 12 한 화면 전환 =====
+         Courses(376:22655) 가 비즈니스 카드 사진이 화면 세로 가운데에 오는 지점에서 고정되고,
+         ① 배경이 네이비로 바뀌며 카드 사진만 남음 (376:22768)
+         ② 카드 사진이 화면 전체로 커짐 (376:22779)
+         ③ 같은 화면 안에서 Contact(376:22917)가 아래에서 올라옴 -->
+    <section class="sec xp sticky-wrap" id="xp" data-ind="7" data-theme="light">
+      <div class="xp__frame" id="xpFrame">
+        <div class="xp__bg" id="xpBg"></div>
+        <div class="courses" id="courses">
+          <div class="head head--center" data-head style="left:643px;top:166px;width:634px">
+            <span class="eyebrow"><i></i>How LangON Works</span>
+            <h2 class="h52"><span class="ln"><span>영어가 필요한 순간은</span></span><span class="ln"><span>모두 다르니까.</span></span></h2>
+            <p class="p18">가벼운 일상 대화도, 중요한 업무도, 새로운 도전도.<br />지금 나에게 필요한 영어부터 시작해요.</p>
+          </div>
+          <article class="ccard" style="left:160px;top:660px">
+            <div class="ccard__img"><img src="assets/card-daily.png" alt="카페에서 대화하는 두 사람" /></div>
+            <div class="ccard__body">
+              <div class="ccard__text">
+                <span class="ccard__cat">DAILY</span>
+                <h3 class="ccard__title">일상 영어</h3>
+                <p class="ccard__desc">가벼운 인사부터 일상의 다양한 대화까지.</p>
+              </div>
+              <div class="ccard__tags">
+                <div><span>#외국인 친구</span><span>#여행</span><span>#운동</span><span>#병원</span><span>#아이 학교</span><span>#스몰토크</span></div>
+                <div><span>#마트</span><span>#은행</span><span>#외식</span><span>#데이트</span><span>#이사</span><span>#행사</span><span>#파티</span></div>
+                <div><span>#집수리</span><span>#운전</span><span>#카페</span><span>#길찾기</span></div>
+              </div>
+            </div>
+          </article>
+          <article class="ccard ccard--mid" style="left:707px;top:770px">
+            <div class="ccard__img"><img src="assets/card-business.png" alt="사무실에서 토론하는 팀" /></div>
+            <div class="ccard__body">
+              <div class="ccard__text">
+                <span class="ccard__cat">BUSINESS</span>
+                <h3 class="ccard__title">비즈니스 영어</h3>
+                <p class="ccard__desc">일상적 업무 소통부터 중요한 비즈니스 미팅까지.</p>
+              </div>
+              <div class="ccard__tags">
+                <div><span>#미팅</span><span>#일정 조율</span><span>#성과 평가</span><span>#피드백 주고받기</span></div>
+                <div><span>#문제해결</span><span>#프로젝트 관리</span><span>#마케팅</span><span>#영업</span><span>#협상</span></div>
+                <div><span>#비즈니스 매너</span><span>#무역</span><span>#물류</span><span>#정중한 요청</span></div>
+              </div>
+            </div>
+          </article>
+          <article class="ccard" style="left:1253px;top:660px">
+            <div class="ccard__img"><img src="assets/card-test.png" alt="시험장에서 답안을 작성하는 응시자" /></div>
+            <div class="ccard__body">
+              <div class="ccard__text">
+                <span class="ccard__cat">TEST PREP</span>
+                <h3 class="ccard__title">영어 평가 대비</h3>
+                <p class="ccard__desc">듣기, 요약, 어휘 등 영어 평가에 필요한 표현과 역량까지.</p>
+              </div>
+              <div class="ccard__tags">
+                <div><span>#S.P.A</span></div>
+                <div><span>#Listening &amp; Summary</span></div>
+                <div><span>#Vocab</span></div>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- 현재 보이는 화면(뷰포트) 영역 -->
+        <div class="xp__view" id="xpView">
+          <div class="xp__scroller" id="xpScroller">
+            <div class="xp__photo" id="xpPhoto">
+              <img class="xp__img" id="xpImg" src="assets/card-business.png" alt="" width="1538" height="1023" />
+              <div class="xp__overlay" id="xpOverlay"></div>
+            </div>
+            <div class="contact" id="contact">
+              <div class="frame-1080 contact__art">
+                  <img class="contact__symbol" id="contactSymbol" src="assets/contact-symbol.svg" alt="" width="1253" height="1325" />
+              </div>
+              <div class="contact__glow"></div>
+              <!-- 376:22931 Rectangle 19: 아래쪽 379px 투명 → #3375FE (푸터 위쪽 그라데이션 390:29463 과 이어짐) -->
+              <div class="contact__fade"></div>
+              <div class="frame-1080">
+                <div class="contact__left">
+                  <div class="head head--static" id="contactHead">
+                    <span class="eyebrow eyebrow--dark"><i></i>Start Speaking</span>
+                    <h2 class="h52 is-white"><span class="ln"><span>이제, 영어가 입 밖으로</span></span><span class="ln"><span>나올 차례.</span></span></h2>
+                    <p class="p18 is-white">생각에 머물던 영어를 실제 대화로,<br />SPEP LangON과 함께 시작해 보세요.</p>
+                  </div>
+                  <a class="btn-sq btn-sq--navy contact__cta" href="#">바로 시작하기 <b>+</b></a>
+                </div>
+                <div class="contact__grid">
+                  <a class="qcard" href="#"><strong>B2B 도입문의</strong><i>+</i><p>팀 · 기업 교육 도입을<br />안내해 드려요.</p></a>
+                  <a class="qcard" href="#"><strong>전화 문의</strong><i>+</i><p>02-2179-5500</p></a>
+                  <a class="qcard" href="#"><strong>이메일 문의</strong><i>+</i><p>help@spepplus.com</p></a>
+                  <a class="qcard" href="#"><strong>앱 다운로드</strong><i>+</i><p>iOS · Android</p></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer (376:22964) ===== -->
+  <footer class="footer" data-theme="dark">
+    <div class="footer__fade" aria-hidden="true"></div>
+    <div class="footer__glow" aria-hidden="true"></div>
+    <div class="footer__left" data-stagger>
+      <div class="footer__brand">
+        <div class="footer__lockup">
+          <img src="assets/footer-symbol.svg" alt="" width="76.916" height="77.181" />
+          <span class="footer__word"><img src="assets/footer-wordmark.svg" alt="LangON" width="341.365" height="87.277" /></span>
+        </div>
+        <button type="button" class="family-btn">패밀리 사이트 <img src="assets/ic-arrow-drop-down-lg.svg" alt="" width="30" height="30" /></button>
+      </div>
+      <p class="footer__copy">© SPEP Center. All Rights Reserved.</p>
+    </div>
+    <div class="footer__right" data-stagger>
+      <div class="footer__links">
+        <div class="footer__col">
+          <p class="footer__label">서비스 소개</p>
+          <ul><li><a href="#">SPEP LangON</a></li><li><a href="#">사용자 후기</a></li><li><a href="#">자주 묻는 질문</a></li><li><a href="#">iOS 앱</a></li><li><a href="#">Android 앱</a></li></ul>
+        </div>
+        <div class="footer__col">
+          <p class="footer__label">비즈니스/제휴</p>
+          <ul><li><a href="#">B2B 도입문의</a></li><li><a href="#">B2B 기업 코드</a></li></ul>
+        </div>
+        <div class="footer__col">
+          <p class="footer__label">고객센터</p>
+          <ul><li>운영시간 - 00:00~00:00</li><li>점심시간 - 00:00~00:00</li><li>서비스 이용문의 - help@spepplus.com</li></ul>
+        </div>
+      </div>
+      <div class="footer__biz">
+        <p>(주)에스피이피센터</p>
+        <p class="footer__row"><span>대표: 이용훈</span><i></i><span>서울시 강남구 언주로 861</span></p>
+        <p class="footer__row"><span>사업자등록번호 120-85-40977</span><i></i><span>통신판매업신고 제2012-서울강남-00461호</span></p>
+        <p>전화: 02-2179-5500</p>
+      </div>
+      <div class="footer__policy">
+        <a href="#" class="is-strong">개인정보 처리방침</a><a href="#">서비스 이용약관</a><a href="#">공지사항</a>
+      </div>
+    </div>
+  </footer>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="js/motion.js"></script>
+</body>
+</html>
